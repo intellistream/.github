@@ -4,6 +4,12 @@ IntelliStream incubates early-stage systems research across intelligent applicat
 
 Projects remain in IntelliStream while their abstraction, maintainers, documentation, tests, reproducibility, licensing, and release process are still taking shape. Mature projects graduate into the organization that owns their long-term technical boundary.
 
+## LLM inference at HUST
+
+The [Shuhao Zhang Research Group](https://me.sage.org.ai/team.html#research-group) at Huazhong University of Science and Technology (HUST, CGCL) develops [GenNova](https://gennova.sage.org.ai/) for Ascend and co-maintains [vLLM-HUST](https://github.com/vLLM-HUST) with open-source contributors. [BidKV](https://github.com/CGCL-codes/BidKV) studies request preemption under KV cache pressure. [LatchMoE](https://me.sage.org.ai/team.html#latchmoe) explores expert offloading for mixture-of-experts models.
+
+[华中科技大学计算机科学与技术学院张书豪课题组](https://lab.sage.org.ai/#hust)依托集群与网格计算湖北省重点实验室（CGCL），研究大模型推理、流处理与动态检索。[张书豪教授](https://me.sage.org.ai/) · [BidKV 论文与代码](https://me.sage.org.ai/team.html#bidkv) · [LatchMoE 的 GPU 实现](https://github.com/Li-changwu/LatchMoE-GPU)
+
 ## Ecosystem
 
 ```text
