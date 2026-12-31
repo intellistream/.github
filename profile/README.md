@@ -29,7 +29,7 @@ IntelliStream research incubator
               shared flagship product
 ```
 
-- [RIDE Lab](https://github.com/RIDE-Lab) conducts agent-native systems research and stewards the core repositories of [SAGE](https://github.com/RIDE-Lab/SAGE).
+- [RIDE Lab](https://github.com/RIDE-Lab) conducts agent-native systems research and stewards the core repositories of [SAGE](https://sage.org.ai/).
 - [DataSys](https://github.com/DataSysResearch) owns framework-neutral stream, graph, vector/index, online-update, query, lifecycle, and benchmark systems.
 - [vLLM-HUST](https://github.com/vLLM-HUST) is the independent inference substrate and owns model runtime, KV/cache scheduling, compilation, kernels, and hardware execution.
 - **SAGE — Streaming-Augmented Generative Execution — is the ecosystem's shared flagship product.** It applies streaming-computing principles to LLM inference and agent execution; [Sage Mate](https://github.com/RIDE-Lab/sage-mate) is an application built with SAGE.
@@ -46,7 +46,7 @@ These organizations collaborate across distinct technical boundaries. RIDE Lab r
 ### RIDE Lab and SAGE Core Stewardship
 
 - [RIDE Lab project directory](https://github.com/RIDE-Lab) - agent-native systems research plus the operational home of the shared SAGE core series.
-- Product entry points: [SAGE](https://github.com/RIDE-Lab/SAGE), [SAGE Docs](https://github.com/RIDE-Lab/SAGE-Docs), [SAGE Agentic](https://github.com/RIDE-Lab/sage-agentic), [SAGE RAG](https://github.com/RIDE-Lab/sage-rag), [SAGE Eval](https://github.com/RIDE-Lab/sage-eval), [SAGE Studio](https://github.com/RIDE-Lab/sage-studio), and [SAGE Tutorials](https://github.com/RIDE-Lab/sage-tutorials).
+- Product entry points: [SAGE](https://sage.org.ai/), [SAGE Docs](https://github.com/RIDE-Lab/SAGE-Docs), [SAGE Agentic](https://github.com/RIDE-Lab/sage-agentic), [SAGE RAG](https://github.com/RIDE-Lab/sage-rag), [SAGE Eval](https://github.com/RIDE-Lab/sage-eval), [SAGE Studio](https://github.com/RIDE-Lab/sage-studio), and [SAGE Tutorials](https://github.com/RIDE-Lab/sage-tutorials).
 - Application: [Sage Mate](https://github.com/RIDE-Lab/sage-mate).
 
 ### vLLM-HUST
